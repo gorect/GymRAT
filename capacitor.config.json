@@ -1,0 +1,6 @@
+{
+  "appId": "com.gymrat.app",
+  "appName": "GymRAT",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
